@@ -11,7 +11,7 @@
 
 ## About Me
 
-I am a **Data Engineer and Data Analyst** with a B.Tech in Computer Science and Engineering from SRM University AP. I specialize in designing scalable ETL pipelines and analytics solutions using Apache Spark, Databricks Delta Live Tables, Apache Airflow, Delta Lake, SQL, and Python — including a pipeline optimization that reduced end-to-end data latency by 80%. My work spans Medallion Architecture data platforms, data warehousing, business intelligence dashboards, and full-stack web development with the MERN stack. Certified in Oracle Cloud Infrastructure Data Science and MongoDB, and with 450+ data structures and algorithms problems solved, I focus on turning complex, raw data into clean, reliable, and actionable insights that support better decisions.
+I am a third-year B.Tech Computer Science and Engineering student at SRM University AP (CGPA: 8.1, graduating 2028) and an aspiring **Data Engineer and Data Analyst**. I build scalable ETL pipelines and analytics solutions with SQL, Python, PySpark, Databricks, Apache Airflow, AWS, and Power BI. My projects include GoodCabs real-time cab analytics, Olist e-commerce data warehousing, Medallion Architecture pipelines, enterprise banking analytics, and the ClimateSync ETL pipeline. Certified by Oracle, MongoDB, and IBM, and having completed a Deloitte data analytics job simulation, I focus on turning raw data into clean, reliable, and actionable insights that support better decisions.
 
 ---
 
