@@ -65,14 +65,14 @@ I am a B.Tech Computer Science and Engineering student at SRM University AP and 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square)
 
-**DSA**
+**Problem Solving**
 
-![DSA](https://img.shields.io/badge/450%2B%20Problems%20Solved-6E40C9?style=flat-square)
-![Arrays](https://img.shields.io/badge/Arrays-6E40C9?style=flat-square)
-![Linked Lists](https://img.shields.io/badge/Linked%20Lists-6E40C9?style=flat-square)
-![Trees](https://img.shields.io/badge/Trees-6E40C9?style=flat-square)
-![Graphs](https://img.shields.io/badge/Graphs-6E40C9?style=flat-square)
-![Dynamic Programming](https://img.shields.io/badge/Dynamic%20Programming-6E40C9?style=flat-square)
+![Solved Business Problems](https://img.shields.io/badge/Solved%20Business%20Problems-0A66C2?style=flat-square)
+![Advanced SQL](https://img.shields.io/badge/Advanced%20SQL-4479A1?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square)
+ 
+ 
+ 
 
 ---
 
