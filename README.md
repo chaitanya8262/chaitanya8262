@@ -11,7 +11,7 @@
 
 ## About Me
 
-I am a **Data Engineer and Data Analyst** based in Vijayawada, India, with a B.Tech in Computer Science and Engineering from SRM University AP. I specialize in designing scalable ETL pipelines and analytics solutions using Apache Spark, Databricks Delta Live Tables, Apache Airflow, Delta Lake, SQL, and Python — including a pipeline optimization that reduced end-to-end data latency by 80%. My work spans Medallion Architecture data platforms, data warehousing, business intelligence dashboards, and full-stack web development with the MERN stack. Certified in Oracle Cloud Infrastructure Data Science and MongoDB, and with 450+ data structures and algorithms problems solved, I focus on turning complex, raw data into clean, reliable, and actionable insights that support better decisions.
+I am a **Data Engineer and Data Analyst** with a B.Tech in Computer Science and Engineering from SRM University AP. I specialize in designing scalable ETL pipelines and analytics solutions using Apache Spark, Databricks Delta Live Tables, Apache Airflow, Delta Lake, SQL, and Python — including a pipeline optimization that reduced end-to-end data latency by 80%. My work spans Medallion Architecture data platforms, data warehousing, business intelligence dashboards, and full-stack web development with the MERN stack. Certified in Oracle Cloud Infrastructure Data Science and MongoDB, and with 450+ data structures and algorithms problems solved, I focus on turning complex, raw data into clean, reliable, and actionable insights that support better decisions.
 
 ---
 
