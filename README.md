@@ -11,7 +11,7 @@
 
 ## About Me
 
-I am a third-year B.Tech Computer Science and Engineering student at SRM University AP (CGPA: 8.1, graduating 2028) and an aspiring **Data Engineer and Data Analyst**. I build scalable ETL pipelines and analytics solutions with SQL, Python, PySpark, Databricks, Apache Airflow, AWS, and Power BI. My projects include GoodCabs real-time cab analytics, Olist e-commerce data warehousing, Medallion Architecture pipelines, enterprise banking analytics, and the ClimateSync ETL pipeline. Certified by Oracle, MongoDB, and IBM, and having completed a Deloitte data analytics job simulation, I focus on turning raw data into clean, reliable, and actionable insights that support better decisions.
+I am a B.Tech Computer Science and Engineering student at SRM University AP and an aspiring **Data Engineer and Data Analyst**. I build scalable ETL pipelines and analytics solutions with SQL, Python, PySpark, Databricks, Apache Airflow, AWS, and Power BI. My projects include GoodCabs real-time cab analytics, Olist e-commerce data warehousing, Medallion Architecture pipelines, enterprise banking analytics, and the ClimateSync ETL pipeline. Certified by Oracle, MongoDB, and IBM, and having completed a Deloitte data analytics job simulation, I focus on turning raw data into clean, reliable, and actionable insights that support better decisions.
 
 ---
 
